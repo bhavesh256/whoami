@@ -19,7 +19,7 @@ export function FolderSection() {
   }));
 
   return (
-    <section className="w-full bg-[#050505] px-6 py-16 sm:px-10 lg:px-16 xl:px-20">
+    <section className="w-full bg-[#050505] px-6 py-16 sm:px-10 sm:py-20 lg:px-16 xl:px-20">
       <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="mb-2 font-mono text-xs uppercase tracking-widest text-zinc-500">

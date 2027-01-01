@@ -7,10 +7,27 @@ export interface Project {
   tech: string[];
   year: string;
   featured: boolean;
-  image?: string; // e.g. "/projects/flint.png" inside public/projects/
+  image?: string;
   liveUrl?: string;
   repoUrl?: string;
   highlights: string[];
+}
+
+export interface ExperienceItem {
+  period: string;
+  title: string;
+  org: string;
+  logo?: string;
+  details: string;
+}
+
+export interface Publication {
+  year: string;
+  title: string;
+  venue: string;
+  role: string;
+  details: string;
+  url?: string;
 }
 
 export const SITE_CONFIG = {
@@ -36,11 +53,10 @@ export const PROJECTS: Project[] = [
     tagline: "Lightweight, fast developer utility built for clean workflows.",
     description:
       "A minimal, performance-focused tool built from the ground up with clean architecture and zero bloat.",
-    tech: ["Go"],
+    tech: ["Go", "CLI", "Systems"],
     year: "2026",
     featured: true,
     // image: "/projects/flint.png",
-    // liveUrl: "https://your-linkit-url.onrender.com",
     repoUrl: "https://github.com/bhavesh256/flint",
     highlights: [
       "Designed for speed, simplicity, and low resource overhead.",
@@ -72,10 +88,11 @@ export const PROJECTS: Project[] = [
     tagline: "Fast web app hosted on Render for organizing and sharing links.",
     description:
       "A lightweight link management web application engineered for speed, simplicity, and clean deployment.",
-    tech: ["React", "Node.js"],
+    tech: ["React", "Node.js", "Render"],
     year: "2026",
     featured: true,
     // image: "/projects/linkit.png",
+    // liveUrl: "https://your-linkit-url.onrender.com",
     repoUrl: "https://github.com/bhavesh256",
     highlights: [
       "Deployed and maintained continuously on Render.",
@@ -91,8 +108,9 @@ export const PROJECTS: Project[] = [
       "A responsive browser-based interactive experience focused on smooth UI feedback and direct manipulation.",
     tech: ["JavaScript", "CSS", "Render"],
     year: "2026",
-    featured: false, // flip to true to show 4 cards on the home screen
+    featured: false,
     // image: "/projects/dragnum.png",
+    // liveUrl: "https://your-dragnum-url.onrender.com",
     repoUrl: "https://github.com/bhavesh256",
     highlights: [
       "Clean, responsive state handling across interactions.",
@@ -101,25 +119,13 @@ export const PROJECTS: Project[] = [
   },
 ];
 
-export const EXPERIENCE = [
+export const EXPERIENCE: ExperienceItem[] = [
   {
-    period: "2026",
+    period: "May 2026 – Aug 2026",
     title: "Contributor & Ambassador — GSSoC 2026",
     org: "GirlScript Summer of Code",
+    logo: "/orgs/gssoc.png",
     details:
       "Contributed across the AI/Agents and Open Source tracks and earned milestone badges.",
-  },
-  {
-    period: "2026",
-    title: "Selected Contributor — SSOC Season 5",
-    org: "Social Summer of Code",
-    details: "Contributed to open-source repositories during Season 5.",
-  },
-  {
-    period: "Research",
-    title: "Artificial Intelligence-Driven Cloudburst Management",
-    org: "Co-Author (International Journal of Climatology / Wiley)",
-    details:
-      "Co-authored research exploring AI approaches for cloudburst detection and management.",
   },
 ];

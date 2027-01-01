@@ -19,7 +19,7 @@ export function FeaturedProjects() {
   }));
 
   return (
-    <section className="w-full bg-[#050505] px-6 py-16 sm:px-10 sm:py-20 lg:px-16 xl:px-20">
+    <section id="projects" className="w-full bg-[#050505] px-6 py-16 sm:px-10 sm:py-20 lg:px-16 xl:px-20">
       <div className="mb-12 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h2 className="text-3xl font-medium tracking-tight text-zinc-100 sm:text-4xl">

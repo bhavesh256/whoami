@@ -17,7 +17,7 @@ export function Experience({ compact = false }: { compact?: boolean }) {
             </div>
 
             {/* Experience list */}
-            <div className="divide-y divide-zinc-800/70 border-y border-zinc-800/70">
+            <div  className="divide-y divide-zinc-800/70 border-y border-zinc-800/70">
                 {EXPERIENCE.map((item, idx) => (
                     <motion.div
                         key={`${item.title}-${idx}`}
@@ -60,7 +60,7 @@ export function Experience({ compact = false }: { compact?: boolean }) {
                         </div>
 
                         {/* Right: Start – End Duration */}
-                        <span className="shrink-0 pl-[60px] font-mono text-xs tracking-wide text-emerald-400 sm:pl-0 sm:text-right">
+                        <span className="shrink-0 pl-[60px] font-mono text-xs tracking-wide text-400 sm:pl-0 sm:text-right">
                             {item.period}
                         </span>
                     </motion.div>

@@ -24,12 +24,12 @@ export function Education() {
                         className="flex flex-col gap-4 py-6 sm:flex-row sm:items-start sm:justify-between"
                     >
                         <div className="flex items-start gap-4">
-                            <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full">
+                            <div className="flex h-14 w-14 shrink-0 items-center justify-center">
                                 {item.logo ? (
                                     <img
                                         src={item.logo}
                                         alt={`${item.institution} logo`}
-                                        className="h-full w-full object-cover"
+                                        className="h-full w-full object-contain"
                                     />
                                 ) : (
                                     <div className="flex h-full w-full items-center justify-center rounded-full border border-zinc-800/90 bg-[#0d0d0d]">

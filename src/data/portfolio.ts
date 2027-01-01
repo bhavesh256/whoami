@@ -163,9 +163,18 @@ export const EDUCATION: EducationItem[] = [
     institution: "Guru Gobind Singh Indraprastha University",
     degree: "Bachelor of Technology in Artificial Intelligence & Machine Learning",
     period: "2025 – 2029",
-    location: "New Delhi, India",
+    location: "Delhi, India",
     logo: "/orgs/ipu.png",
     details:
       "CGPA: 9.39/10",
+  },
+  {
+    institution: "Vishwa Bharti Public School",
+    degree: "All India Senior School Certificate Examination",
+    period: "",
+    location: "Delhi, India",
+    logo: "/orgs/vbps.png",
+    details:
+      "",
   },
 ];

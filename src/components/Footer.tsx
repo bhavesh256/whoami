@@ -1,4 +1,6 @@
 import { SITE_CONFIG } from "@/data/portfolio";
+import { motion } from "framer-motion";
+import { HeroSocialDock } from "./HeroSocialDock";
 
 export function Footer() {
   return (
@@ -7,7 +9,8 @@ export function Footer() {
         <p>
           © {new Date().getFullYear()} {SITE_CONFIG.name}
         </p>
-        <p className="text-zinc-600">Thanks for scrolling.</p>
+        
+        <HeroSocialDock />
       </div>
     </footer>
   );

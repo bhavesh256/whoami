@@ -129,3 +129,43 @@ export const EXPERIENCE: ExperienceItem[] = [
       "Contributed across the AI/Agents and Open Source tracks and earned milestone badges.",
   },
 ];
+
+export interface SocietyItem {
+  name: string;
+  role: string;
+  org: string;
+  period: string;
+  logo?: string;
+  details: string;
+}
+
+export const SOCIETIES: SocietyItem[] = [
+  {
+    name: "TEAM SPANDAN",
+    role: "Participant — Spandan Hunt",
+    org: "Vivekananda Institute of Professional Studies-Technical Campus (VIPS-TC)",
+    period: "VIPS-TC",
+    details: "Participated in the Spandan Hunt event organized by TEAM SPANDAN.",
+  },
+];
+
+export interface EducationItem {
+  institution: string;
+  degree: string;
+  period: string;
+  location?: string;
+  logo?: string;
+  details?: string;
+}
+
+export const EDUCATION: EducationItem[] = [
+  {
+    institution: "Guru Gobind Singh Indraprastha University",
+    degree: "Bachelor of Technology in Artificial Intelligence & Machine Learning",
+    period: "2025 – 2029",
+    location: "New Delhi, India",
+    logo: "/orgs/ipu.png",
+    details:
+      "CGPA: 9.39/10",
+  },
+];

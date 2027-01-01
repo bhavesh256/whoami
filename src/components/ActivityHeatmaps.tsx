@@ -181,11 +181,9 @@ export function ActivityHeatmaps() {
         >
             {/* Header */}
             <div className="mb-6">
-                <p className="mb-2 font-mono text-xs uppercase tracking-widest text-zinc-500">
-                    Consistency
-                </p>
+                
                 <h2 className="text-3xl font-medium tracking-tight text-zinc-100 sm:text-4xl">
-                    Activity
+                    Contributions & Streaks
                 </h2>
             </div>
 

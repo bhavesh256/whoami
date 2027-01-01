@@ -59,5 +59,5 @@ export function HeroSocialDock() {
         },
     ];
 
-    return <FloatingDock label="Socials" items={links} />;
+    return <FloatingDock items={links} />;
 }

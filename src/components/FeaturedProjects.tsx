@@ -22,11 +22,8 @@ export function FeaturedProjects() {
     <section className="w-full bg-[#050505] px-6 py-16 sm:px-10 sm:py-20 lg:px-16 xl:px-20">
       <div className="mb-12 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="mb-2 font-mono text-xs uppercase tracking-widest text-zinc-500">
-            Selected Work
-          </p>
           <h2 className="text-3xl font-medium tracking-tight text-zinc-100 sm:text-4xl">
-            Projects
+            Featured Projects
           </h2>
         </div>
 

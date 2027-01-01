@@ -21,14 +21,7 @@ export function Hero() {
         </h1>
       </motion.div>
 
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-        className="mt-10 flex w-full justify-center sm:mt-14"
-      >
-        <HeroSocialDock />
-      </motion.div>
+      
     </section>
   );
 }

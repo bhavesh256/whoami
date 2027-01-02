@@ -89,12 +89,14 @@ export default function FlipCard({
     setGlarePos((prev) => ({ ...prev, active: false }));
   };
 
-  const rotateY = axis === "y" ? (flipped ? 180 : 0) + tiltState.y : tiltState.y;
-  const rotateX = axis === "x" ? (flipped ? 180 : 0) + tiltState.x : tiltState.x;
+  const rotateY =
+    axis === "y" ? (flipped ? 180 : 0) + tiltState.y : tiltState.y;
+  const rotateX =
+    axis === "x" ? (flipped ? 180 : 0) + tiltState.x : tiltState.x;
 
   const boxShadow = shadow
     ? `0 20px 45px -15px color-mix(in srgb, ${shadowColor} ${Math.round(
-        shadowOpacity * 100
+        shadowOpacity * 100,
       )}%, transparent)`
     : "none";
 

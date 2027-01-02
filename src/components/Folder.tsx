@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Globe } from "lucide-react";
 import FlipCard from "./FlipCard";
 
-export interface FolderItem {
+interface FolderItem {
   title: string;
   subtitle?: string;
   description?: string;

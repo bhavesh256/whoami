@@ -9,13 +9,13 @@ export async function GET() {
       `https://github-contributions-api.jogruber.de/v4/${username}?y=last`,
       {
         next: { revalidate: 3600 }, // cache for 1 hour
-      }
+      },
     );
 
     if (!res.ok) {
       return NextResponse.json(
         { error: "GitHub API failed" },
-        { status: res.status }
+        { status: res.status },
       );
     }
 
@@ -24,7 +24,7 @@ export async function GET() {
   } catch {
     return NextResponse.json(
       { error: "Unable to fetch GitHub contributions" },
-      { status: 500 }
+      { status: 500 },
     );
   }
 }

@@ -30,7 +30,7 @@ export async function GET() {
     if (!res.ok) {
       return NextResponse.json(
         { error: "LeetCode API failed" },
-        { status: res.status }
+        { status: res.status },
       );
     }
 
@@ -49,7 +49,7 @@ export async function GET() {
   } catch {
     return NextResponse.json(
       { error: "Unable to fetch LeetCode calendar" },
-      { status: 500 }
+      { status: 500 },
     );
   }
 }

@@ -48,11 +48,11 @@ export function WakeWave({
       const width = el.clientWidth;
       const count = Math.max(12, Math.floor((width + gap) / (barWidth + gap)));
       const factors = Array.from({ length: count }, (_, i) =>
-        getBaseHeightFactor(i)
+        getBaseHeightFactor(i),
       );
       baseFactorsRef.current = factors;
-      currentHeightsRef.current = factors.map(
-        (f) => Math.max(4, restHeight * (0.45 + f * 0.9))
+      currentHeightsRef.current = factors.map((f) =>
+        Math.max(4, restHeight * (0.45 + f * 0.9)),
       );
       setBarCount(count);
     };

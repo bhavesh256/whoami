@@ -17,7 +17,7 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 h-14 border-b border-white/10 bg-[#050505]/40 shadow-[0_8px_32px_rgba(0,0,0,0.45)] backdrop-blur-xl backdrop-saturate-150 transition-[transform,opacity] duration-300 ${
+      className={`fixed inset-x-0 top-0 z-50 h-10 border-b border-white/10 bg-[#050505]/40 shadow-[0_8px_32px_rgba(0,0,0,0.45)] backdrop-blur-xl backdrop-saturate-150 transition-[transform,opacity] duration-300 ${
         visible
           ? "translate-y-0 opacity-100"
           : "-translate-y-full pointer-events-none opacity-0"
@@ -26,12 +26,12 @@ export function Navbar() {
       <nav className="mx-auto flex h-full w-full items-center justify-between px-6 sm:px-10 lg:px-14">
         <a
           href="#hero"
-          className="text-base font-medium tracking-tight text-[#ecece4]"
+          className="text-sm font-medium tracking-tight text-[#ecece4]"
         >
           bhavesh<span className="text-emerald-400">.</span>
         </a>
 
-        <div className="flex items-center gap-6 text-sm text-zinc-300">
+        <div className="flex items-center gap-5 text-xs text-zinc-300">
           <a href="#hero" className="transition hover:text-[#ecece4]">
             Home
           </a>

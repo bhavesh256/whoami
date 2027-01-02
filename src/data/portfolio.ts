@@ -21,7 +21,7 @@ export interface ExperienceItem {
   details: string;
 }
 
-export interface Publication {
+interface Publication {
   year: string;
   title: string;
   venue: string;
@@ -73,7 +73,7 @@ export const PROJECTS: Project[] = [
       "A streamlined healthcare utility designed during Infinity Hacks 2026 to make medical workflows faster and more accessible.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
     year: "2026",
-    featured: true,
+    featured: false,
     // image: "/projects/medizin.png",
     repoUrl: "https://github.com/bhavesh256",
     highlights: [
@@ -130,7 +130,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   },
 ];
 
-export interface SocietyItem {
+interface SocietyItem {
   name: string;
   role: string;
   org: string;
@@ -139,13 +139,14 @@ export interface SocietyItem {
   details: string;
 }
 
-export const SOCIETIES: SocietyItem[] = [
+const SOCIETIES: SocietyItem[] = [
   {
     name: "TEAM SPANDAN",
     role: "Participant — Spandan Hunt",
     org: "Vivekananda Institute of Professional Studies-Technical Campus (VIPS-TC)",
     period: "VIPS-TC",
-    details: "Participated in the Spandan Hunt event organized by TEAM SPANDAN.",
+    details:
+      "Participated in the Spandan Hunt event organized by TEAM SPANDAN.",
   },
 ];
 
@@ -161,12 +162,12 @@ export interface EducationItem {
 export const EDUCATION: EducationItem[] = [
   {
     institution: "Guru Gobind Singh Indraprastha University",
-    degree: "Bachelor of Technology in Artificial Intelligence & Machine Learning",
+    degree:
+      "Bachelor of Technology in Artificial Intelligence & Machine Learning",
     period: "2025 – 2029",
     location: "Delhi, India",
     logo: "/orgs/ipu.png",
-    details:
-      "CGPA: 9.39/10",
+    details: "CGPA: 9.39/10",
   },
   {
     institution: "Vishwa Bharti Public School",
@@ -174,7 +175,6 @@ export const EDUCATION: EducationItem[] = [
     period: "",
     location: "Delhi, India",
     logo: "/orgs/vbps.png",
-    details:
-      "",
+    details: "",
   },
 ];

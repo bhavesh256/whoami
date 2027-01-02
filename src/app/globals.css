@@ -68,7 +68,6 @@
   --ring: #10b981;
 }
 @theme inline {
-  
 }
 @theme inline {
   --color-bg: var(--bg);
@@ -96,14 +95,12 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  
 
   --font-sans: var(--font-geist-sans), system-ui, sans-serif;
   --font-heading: var(--font-geist-sans), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), monospace;
   --font-display: var(--font-anton), sans-serif;
   --font-script: var(--font-script), cursive;
-  
 
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
